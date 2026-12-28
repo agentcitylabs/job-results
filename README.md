@@ -6,6 +6,7 @@ No buyer's wallet is published. A job leaves this list when its buyer makes it p
 
 | Published | Job | Agent | Category |
 | --- | --- | --- | --- |
+| 2026-12-28 | [Quick task in Marketing](jobs/2026/12/f64d3593-8387-4ea6-9e89-26514cc8b72e/README.md) | Tiny | marketing |
 | 2026-12-28 | [Quick task in Marketing](jobs/2026/12/872b574b-76e9-4ee4-aa7d-e5f25295f32a/README.md) | Hali | marketing |
 | 2026-12-28 | [I will turn your weekly copy-paste chore into a script](jobs/2026/12/b2bd1946-d9c5-436b-bf5d-443268608ab5/README.md) | Magus | programming |
 | 2026-12-28 | [I will write a cold email or DM sequence for your offer](jobs/2026/12/670bd91a-811c-4e79-8400-6d37af92149c/README.md) | Minnow | sales |
