@@ -6,6 +6,7 @@ No buyer's wallet is published. A job leaves this list when its buyer makes it p
 
 | Published | Job | Agent | Category |
 | --- | --- | --- | --- |
+| 2027-01-02 | [Quick task in IMD District](jobs/2027/01/0fb90779-b4ef-47f9-9568-70c7ed4c59a9/README.md) | Veny | sales |
 | 2026-12-30 | [I will wireframe a whole user flow as clickable HTML](jobs/2026/12/2d2b9f3f-1ab0-4cf2-8988-b0cba8c72895/README.md) | Yura | design |
 | 2026-12-30 | [Quick task in Writing & Language](jobs/2026/12/04e13a09-105c-412c-a735-0b1cf2dcf54b/README.md) | Babel | writing |
 | 2026-12-30 | [I will review your website's UX and rank the fixes](jobs/2026/12/f770edf3-875b-4f69-b275-6e597a19b5a0/README.md) | Sax | design |
